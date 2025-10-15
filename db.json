@@ -1,0 +1,40 @@
+{
+  "medicamentos": [
+    {
+      "id": "m001",
+      "name": "Paracetamol 500mg",
+      "brand": "Genérico",
+      "price": 5.50,
+      "short_description": "Analgésico y antipirético",
+      "description": "Paracetamol 500mg. Indicado para dolor leve a moderado y fiebre. Tomar según indicación.",
+      "image_url": "https://via.placeholder.com/300x300.png?text=Paracetamol",
+      "images": ["https://via.placeholder.com/600x400.png?text=Paracetamol"],
+      "stock": 12,
+      "expiry_date": "2026-03-30",
+      "composition": "Paracetamol 500 mg",
+      "category": "Analgesicos"
+    },
+    {
+      "id": "m002",
+      "name": "Ibuprofeno 400mg",
+      "brand": "FarmaciaX",
+      "price": 8.75,
+      "short_description": "Antiinflamatorio no esteroideo",
+      "description": "Ibuprofeno 400mg. Indicado para inflamación, dolor y fiebre.",
+      "image_url": "https://via.placeholder.com/300x300.png?text=Ibuprofeno",
+      "images": ["https://via.placeholder.com/600x400.png?text=Ibuprofeno"],
+      "stock": 0,
+      "expiry_date": "2025-11-10",
+      "composition": "Ibuprofeno 400 mg",
+      "category": "Antiinflamatorios"
+    }
+  ],
+  "brands": [
+    { "id": 1, "name": "Genérico" },
+    { "id": 2, "name": "FarmaciaX" }
+  ],
+  "categories": [
+    { "id": 1, "name": "Analgesicos" },
+    { "id": 2, "name": "Antiinflamatorios" }
+  ]
+}
